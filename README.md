@@ -17,28 +17,28 @@ protection devices.
 - **Industrial Automation**
 - **Embedded/IoT Systems**
 
-## Featured Project
+## Projects
 
-### Solar PV & Power Factor Calculator
+Engineering projects built as simulations and teaching models (not certified or field-deployed firmware).
 
-A Python and Streamlit engineering toolkit for electrical power studies:
-
-- Three-phase power factor correction and capacitor bank sizing in kVAR
-- Before/after line current reduction for a target power factor
-- Off-grid solar PV array and battery bank sizing from daily load and peak sun hours
-
-**Stack:** Python · Streamlit · Power Systems Analysis
-
-[View the repository](https://github.com/EliasApiwi/solar-pv-and-power-factor-calculator) ·
-[Explore more on GitHub](https://github.com)
+| Project | What it is |
+| --- | --- |
+| [smart-grid-ai-fault-classification-and-localization](https://github.com/EliasApiwi/smart-grid-ai-fault-classification-and-localization) | Simulated 225 kV transmission-line fault classification and traveling-wave/wavelet localization across Verilog, C++17, IEC 61131-3 ST, MATLAB, Python and TypeScript. |
+| [iec61850-digital-substation-and-pmu-twin](https://github.com/EliasApiwi/iec61850-digital-substation-and-pmu-twin) | Simulated IEC 61850 digital substation bay and PMU twin: merging unit, GOOSE protection IED, bay PLC, SCL, synchrophasors and a web SCADA HMI. |
+| [ev-fast-charger-and-v2g-microgrid-ems](https://github.com/EliasApiwi/ev-fast-charger-and-v2g-microgrid-ems) | Parametrised model and simulator of a 150 kW solar-assisted CCS2 DC fast-charging station with V2G, battery storage, energy management and OCPP 2.0.1. |
+| [industrial-modbus-gateway-and-predictive-maintenance](https://github.com/EliasApiwi/industrial-modbus-gateway-and-predictive-maintenance) | ESP32-S3 Modbus RTU/TCP and MQTT gateway for condition monitoring of rotating machinery, with ISO 10816-3 vibration metrics and a Streamlit dashboard. |
+| [fpga-svpwm-inverter-matlab-simulation](https://github.com/EliasApiwi/fpga-svpwm-inverter-matlab-simulation) | Three-phase SVPWM inverter and PMSM field-oriented control: MATLAB/Octave models plus synthesizable Verilog modulator with dead-time and trip logic, self-checking testbench. |
+| [plc-desalination-ro-plant-automation](https://github.com/EliasApiwi/plc-desalination-ro-plant-automation) | IEC 61131-3 Structured Text control package for a seawater reverse-osmosis plant's pumping and dosing skid, targeting CODESYS, TIA Portal and OpenPLC. |
+| [mv-substation-protection-relay-simulator](https://github.com/EliasApiwi/mv-substation-protection-relay-simulator) | Python/Streamlit simulator for a 22 kV/400 V substation: IEC 60909 short-circuit currents, IEC 60255-151 overcurrent relays, CT duty and coordination curves. |
+| [solar-pv-and-power-factor-calculator](https://github.com/EliasApiwi/solar-pv-and-power-factor-calculator) | 3-phase power factor correction and off-grid solar PV/battery sizing tool (Python, Streamlit). |
 
 ## Technical Skills
 
 | Area | Tools and methods |
 | --- | --- |
-| **Programming & simulation** | Python, MATLAB/Simulink, C/C++ |
+| **Programming & simulation** | Python, MATLAB/Octave, C/C++, TypeScript, Verilog |
 | **Embedded systems** | ESP32/Arduino, sensor interfaces, MQTT telemetry |
-| **Automation** | PLC/Automation, control logic, industrial sensing |
+| **Automation** | IEC 61131-3 Structured Text, IEC 61850, Modbus, SCADA/HMI |
 | **Power engineering** | Power Systems Analysis, renewable energy systems |
 
 ---
