@@ -30,6 +30,7 @@ Engineering projects built as simulations and teaching models (not certified or 
 | [fpga-svpwm-inverter-matlab-simulation](https://github.com/EliasApiwi/fpga-svpwm-inverter-matlab-simulation) | Three-phase SVPWM inverter and PMSM field-oriented control: MATLAB/Octave models plus synthesizable Verilog modulator with dead-time and trip logic, self-checking testbench. |
 | [plc-desalination-ro-plant-automation](https://github.com/EliasApiwi/plc-desalination-ro-plant-automation) | IEC 61131-3 Structured Text control package for a seawater reverse-osmosis plant's pumping and dosing skid, targeting CODESYS, TIA Portal and OpenPLC. |
 | [mv-substation-protection-relay-simulator](https://github.com/EliasApiwi/mv-substation-protection-relay-simulator) | Python/Streamlit simulator for a 22 kV/400 V substation: IEC 60909 short-circuit currents, IEC 60255-151 overcurrent relays, CT duty and coordination curves. |
+| [induction-motor-digital-twin-and-fault-diagnosis](https://github.com/EliasApiwi/induction-motor-digital-twin-and-fault-diagnosis) | Digital twin of a 3-phase induction motor (dq model) with broken-rotor-bar and bearing fault diagnosis by stator current signature analysis. |
 | [solar-pv-and-power-factor-calculator](https://github.com/EliasApiwi/solar-pv-and-power-factor-calculator) | 3-phase power factor correction and off-grid solar PV/battery sizing tool (Python, Streamlit). |
 
 ## Technical Skills
