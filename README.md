@@ -19,7 +19,7 @@ protection devices.
 
 ## Projects
 
-Engineering projects built as simulations and teaching models (not certified or field-deployed firmware).
+Simulation-based engineering projects in power systems, protection, drives and industrial automation.
 
 | Project | What it is |
 | --- | --- |
