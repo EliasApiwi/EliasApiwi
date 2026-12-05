@@ -23,15 +23,15 @@ Engineering projects built as simulations and teaching models (not certified or 
 
 | Project | What it is |
 | --- | --- |
-| [smart-grid-ai-fault-classification-and-localization](https://github.com/EliasApiwi/smart-grid-ai-fault-classification-and-localization) | Simulated 225 kV transmission-line fault classification and traveling-wave/wavelet localization across Verilog, C++17, IEC 61131-3 ST, MATLAB, Python and TypeScript. |
-| [iec61850-digital-substation-and-pmu-twin](https://github.com/EliasApiwi/iec61850-digital-substation-and-pmu-twin) | Simulated IEC 61850 digital substation bay and PMU twin: merging unit, GOOSE protection IED, bay PLC, SCL, synchrophasors and a web SCADA HMI. |
-| [ev-fast-charger-and-v2g-microgrid-ems](https://github.com/EliasApiwi/ev-fast-charger-and-v2g-microgrid-ems) | Parametrised model and simulator of a 150 kW solar-assisted CCS2 DC fast-charging station with V2G, battery storage, energy management and OCPP 2.0.1. |
-| [industrial-modbus-gateway-and-predictive-maintenance](https://github.com/EliasApiwi/industrial-modbus-gateway-and-predictive-maintenance) | ESP32-S3 Modbus RTU/TCP and MQTT gateway for condition monitoring of rotating machinery, with ISO 10816-3 vibration metrics and a Streamlit dashboard. |
-| [fpga-svpwm-inverter-matlab-simulation](https://github.com/EliasApiwi/fpga-svpwm-inverter-matlab-simulation) | Three-phase SVPWM inverter and PMSM field-oriented control: MATLAB/Octave models plus synthesizable Verilog modulator with dead-time and trip logic, self-checking testbench. |
-| [plc-desalination-ro-plant-automation](https://github.com/EliasApiwi/plc-desalination-ro-plant-automation) | IEC 61131-3 Structured Text control package for a seawater reverse-osmosis plant's pumping and dosing skid, targeting CODESYS, TIA Portal and OpenPLC. |
-| [mv-substation-protection-relay-simulator](https://github.com/EliasApiwi/mv-substation-protection-relay-simulator) | Python/Streamlit simulator for a 22 kV/400 V substation: IEC 60909 short-circuit currents, IEC 60255-151 overcurrent relays, CT duty and coordination curves. |
-| [induction-motor-digital-twin-and-fault-diagnosis](https://github.com/EliasApiwi/induction-motor-digital-twin-and-fault-diagnosis) | Digital twin of a 3-phase induction motor (dq model) with broken-rotor-bar and bearing fault diagnosis by stator current signature analysis. |
-| [solar-pv-and-power-factor-calculator](https://github.com/EliasApiwi/solar-pv-and-power-factor-calculator) | 3-phase power factor correction and off-grid solar PV/battery sizing tool (Python, Streamlit). |
+| [smart-grid-ai-fault-classification-and-localization](https://github.com/iliasskjaja/smart-grid-ai-fault-classification-and-localization) | Simulated 225 kV transmission-line fault classification and traveling-wave/wavelet localization across Verilog, C++17, IEC 61131-3 ST, MATLAB, Python and TypeScript. |
+| [iec61850-digital-substation-and-pmu-twin](https://github.com/iliasskjaja/iec61850-digital-substation-and-pmu-twin) | Simulated IEC 61850 digital substation bay and PMU twin: merging unit, GOOSE protection IED, bay PLC, SCL, synchrophasors and a web SCADA HMI. |
+| [ev-fast-charger-and-v2g-microgrid-ems](https://github.com/iliasskjaja/ev-fast-charger-and-v2g-microgrid-ems) | Parametrised model and simulator of a 150 kW solar-assisted CCS2 DC fast-charging station with V2G, battery storage, energy management and OCPP 2.0.1. |
+| [industrial-modbus-gateway-and-predictive-maintenance](https://github.com/iliasskjaja/industrial-modbus-gateway-and-predictive-maintenance) | ESP32-S3 Modbus RTU/TCP and MQTT gateway for condition monitoring of rotating machinery, with ISO 10816-3 vibration metrics and a Streamlit dashboard. |
+| [fpga-svpwm-inverter-matlab-simulation](https://github.com/iliasskjaja/fpga-svpwm-inverter-matlab-simulation) | Three-phase SVPWM inverter and PMSM field-oriented control: MATLAB/Octave models plus synthesizable Verilog modulator with dead-time and trip logic, self-checking testbench. |
+| [plc-desalination-ro-plant-automation](https://github.com/iliasskjaja/plc-desalination-ro-plant-automation) | IEC 61131-3 Structured Text control package for a seawater reverse-osmosis plant's pumping and dosing skid, targeting CODESYS, TIA Portal and OpenPLC. |
+| [mv-substation-protection-relay-simulator](https://github.com/iliasskjaja/mv-substation-protection-relay-simulator) | Python/Streamlit simulator for a 22 kV/400 V substation: IEC 60909 short-circuit currents, IEC 60255-151 overcurrent relays, CT duty and coordination curves. |
+| [induction-motor-digital-twin-and-fault-diagnosis](https://github.com/iliasskjaja/induction-motor-digital-twin-and-fault-diagnosis) | Digital twin of a 3-phase induction motor (dq model) with broken-rotor-bar and bearing fault diagnosis by stator current signature analysis. |
+| [solar-pv-and-power-factor-calculator](https://github.com/iliasskjaja/solar-pv-and-power-factor-calculator) | 3-phase power factor correction and off-grid solar PV/battery sizing tool (Python, Streamlit). |
 
 ## Technical Skills
 
@@ -44,4 +44,4 @@ Engineering projects built as simulations and teaching models (not certified or 
 
 ---
 
-ENSA Agadir · Agadir, Morocco · [GitHub](https://github.com/EliasApiwi)
+ENSA Agadir · Agadir, Morocco · [GitHub](https://github.com/iliasskjaja)
